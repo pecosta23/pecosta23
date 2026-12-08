@@ -13,6 +13,9 @@
 
 | Project | What | Stack |
 |---|---|---|
+| ⭐ [mcp-agent-hub](https://github.com/pecosta23/mcp-agent-hub) | Claude agent orchestrating several MCP servers (BCB macro data, CNPJ registry, notes) | MCP · Claude · asyncio |
+| ⭐ [credit-risk-mlops](https://github.com/pecosta23/credit-risk-mlops) | Collections prioritization: out-of-time validation, model card, API, Docker, CI | scikit-learn · FastAPI · Docker |
+| ⭐ [rag-docs-br](https://github.com/pecosta23/rag-docs-br) | Cited RAG over Brazilian regulation with a retrieval eval gate in CI | BM25 · Claude · pytest |
 | [langchain-sentiment-agent](https://github.com/pecosta23/langchain-sentiment-agent) | ML model exposed as a tool to an LLM agent | LangChain · Claude · scikit-learn |
 | [stock-advisor-agent](https://github.com/pecosta23/stock-advisor-agent) | Self-tuning trading agent with memory + dashboard | Python · LSTM · React |
 | [lstm-stock-forecast-api](https://github.com/pecosta23/lstm-stock-forecast-api) | LSTM forecaster with background training | FastAPI · Docker |
@@ -25,6 +28,7 @@
 
 #### 🛠️ Stack
 
+![MCP](https://img.shields.io/badge/MCP-000?style=flat-square&logo=anthropic&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1A6FB5?style=flat-square)
