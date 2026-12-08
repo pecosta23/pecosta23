@@ -23,7 +23,7 @@
 | [mafaulda-fault-diagnosis](https://github.com/pecosta23/mafaulda-fault-diagnosis) | Predictive maintenance from vibration signals | FFT · RF · XGBoost |
 | [literary-digest-bias-study](https://github.com/pecosta23/literary-digest-bias-study) | Measuring and correcting sampling bias (paper + poster) | pandas · scikit-learn |
 | [cell-signal-coverage-map](https://github.com/pecosta23/cell-signal-coverage-map) | 13k self-collected signal readings → tower placement | DBSCAN · Shapely · Folium |
-| [YtSumma](https://github.com/pecosta23/YtSumma) | Offline YouTube → Whisper → Llama → PDF | Whisper · llama.cpp |
+| [ytsumma](https://github.com/pecosta23/ytsumma) | Offline YouTube → Whisper → Llama → PDF | Whisper · llama.cpp |
 | [b3-ibov-s3-pipeline](https://github.com/pecosta23/b3-ibov-s3-pipeline) | B3 data → partitioned Parquet on S3 | AWS · pyarrow |
 
 #### 🛠️ Stack
